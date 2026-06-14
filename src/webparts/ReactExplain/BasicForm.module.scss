@@ -1,0 +1,35 @@
+.formTitle {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.formContainer {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #4821e3;
+  border-radius: 8px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.inputWrapper{
+  position: relative;
+
+}
+
+.inputIcon {
+  position: absolute;
+  right: 15px;
+  top: 38px;
+  color: #4821e3;
+  z-index: 10;
+  pointer-events: none;
+}
+
+:global(.ms-TextField-field) {
+  padding-right: 40px !important;
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfxprojectone-client-side-solution",
+    "id": "7ffec1cd-a46c-4323-b5f6-c7416dae2034",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfxprojectone description"
+      },
+      "longDescription": {
+        "default": "spfxprojectone description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfxprojectone Feature",
+        "description": "The feature that activates elements of the spfxprojectone solution.",
+        "id": "8a560983-4d9c-4c02-9a8b-da0206b3a1a8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfxprojectone.sppkg"
+  }
+}

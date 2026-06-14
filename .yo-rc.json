@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.23.0",
+    "libraryName": "spfxprojectone",
+    "libraryId": "7ffec1cd-a46c-4323-b5f6-c7416dae2034",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfxprojectone",
+    "solutionShortDescription": "spfxprojectone description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
